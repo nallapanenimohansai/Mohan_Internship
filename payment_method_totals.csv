@@ -1,0 +1,6 @@
+payment_method,amount,transactions
+Card,2549.0,3
+Bank Transfer,1500.0,1
+UPI,1005.0,4
+Unknown,650.0,1
+Cash,420.0,4

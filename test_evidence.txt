@@ -1,0 +1,49 @@
+test_category_totals_and_share (test_expense_analysis.TestAnalysis.test_category_totals_and_share) ... ok
+test_create_analysis_writes_files (test_expense_analysis.TestAnalysis.test_create_analysis_writes_files) ... ok
+test_daily_cumulative (test_expense_analysis.TestAnalysis.test_daily_cumulative) ... ok
+test_main_missing_input_raises (test_expense_analysis.TestAnalysis.test_main_missing_input_raises) ... ok
+test_main_with_cli_paths (test_expense_analysis.TestAnalysis.test_main_with_cli_paths) ... ok
+test_monthly_totals (test_expense_analysis.TestAnalysis.test_monthly_totals) ... ok
+test_payment_method_totals (test_expense_analysis.TestAnalysis.test_payment_method_totals) ... ok
+test_summary_statistics (test_expense_analysis.TestAnalysis.test_summary_statistics) ... ok
+test_summary_statistics_empty (test_expense_analysis.TestAnalysis.test_summary_statistics_empty) ... ok
+test_top_expenses_order_and_limit (test_expense_analysis.TestAnalysis.test_top_expenses_order_and_limit) ... ok
+test_boundary_zero_amount_is_valid (test_expense_analysis.TestExpenseCleaning.test_boundary_zero_amount_is_valid) ... ok
+test_missing_required_column_raises_error (test_expense_analysis.TestExpenseCleaning.test_missing_required_column_raises_error) ... ok
+test_missing_values_are_filled (test_expense_analysis.TestExpenseCleaning.test_missing_values_are_filled) ... ok
+test_negative_amount_is_removed (test_expense_analysis.TestExpenseCleaning.test_negative_amount_is_removed) ... ok
+test_normal_cleaning_and_duplicate_id (test_expense_analysis.TestExpenseCleaning.test_normal_cleaning_and_duplicate_id) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.897s
+
+OK
+Original records: 1
+Cleaned records: 1
+
+Summary statistics (₹):
+  count   1
+  total   10.0
+  mean    10.0
+  median  10.0
+  min     10.0
+  max     10.0
+  std     0.0
+
+Category-wise totals:
+category  amount  share_pct
+    Food    10.0      100.0
+
+Payment-method totals:
+payment_method  amount  transactions
+           UPI    10.0             1
+
+Monthly totals:
+  month  amount  transactions
+2026-01    10.0             1
+
+Top 1 expenses:
+expense_id       date category  amount description
+        A1 2026-01-01     Food    10.0           x
+
+Outputs written to: C:\Users\nalla\AppData\Local\Temp\tmpwzb8l3_y\out
