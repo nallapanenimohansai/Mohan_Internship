@@ -1,0 +1,8 @@
+Mean: 3.0
+Median: 3.0
+Population variance: 2.0
+Sample variance: 2.5
+Covariance: 23.200000000000003
+Correlation: 0.996157810530453
+Outlier mean: 7.0
+Outlier median: 3.0
